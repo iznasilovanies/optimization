@@ -1,0 +1,13 @@
+EXPORTS
+ApplyAdvancedOptimizations
+OptimizeWin32PrioritySeparation
+OptimizeMMCSSAdvanced
+OptimizeHAGSAdvanced
+OptimizeFSOAdvanced
+OptimizeUSBControllersAdvanced
+OptimizeTimersAdvanced
+OptimizeSystemTimerInterruptsAdvanced
+OptimizeDWMAndCSRSSAdvanced
+OptimizeGameInputServicesAdvanced
+OptimizeCStatesAdvanced
+

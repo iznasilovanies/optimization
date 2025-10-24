@@ -1,0 +1,16 @@
+EXPORTS
+ApplyAllRealOptimizations
+OptimizeWin32PrioritySeparationReal
+OptimizeMMCSSReal
+OptimizeHAGSReal
+OptimizeFSOReal
+OptimizeUSBControllersReal
+OptimizeTimersReal
+OptimizeSystemTimerInterruptsReal
+OptimizeDWMAndCSRSSReal
+OptimizeGameInputServicesReal
+OptimizeCStatesReal
+OptimizeInterruptAffinityReal
+OptimizeDPCAffinityReal
+OptimizeMSRRegistersReal
+

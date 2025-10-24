@@ -1,0 +1,11 @@
+EXPORTS
+ApplyAllLLGRETechniques
+FindParameterWithoutSymbolsLLGRE
+SearchParameterValueLLGRE
+ReadKernelStructureLLGRE
+WriteKernelStructureLLGRE
+AnalyzeModuleMemoryLLGRE
+GetModuleBaseAddressLLGRE
+DumpModuleMemoryLLGRE
+FindParameterByValueLLGRE
+
